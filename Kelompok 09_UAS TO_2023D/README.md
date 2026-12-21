@@ -65,8 +65,6 @@ Artikel menggunakan LINGO 18.0, sedangkan kelompok memakai Python.
 
 Jam kerja terpakai penuh (240 jam), sedangkan modal baru terpakai 51,6%.
 
-![Rencana produksi optimal](<Revisi/Rencana Produksi.png>)
-
 Solusi yang sama diperoleh dari SciPy `milp` (HiGHS), enumerasi 335 solusi layak, dan Branch and Bound manual (69 simpul).
 
 ### Verifikasi
@@ -92,12 +90,6 @@ Solusi yang sama diperoleh dari SciPy `milp` (HiGHS), enumerasi 335 solusi layak
 - **Lead time belum berpengaruh** pada pergeseran −3 sampai +7 hari. Dampaknya baru muncul sekitar +11 hari.
 - **Rencana hati-hati** (2, 7, 3), yang dihitung dari permintaan 70%, menghasilkan Rp11.913.400 atau 4,5% di bawah optimum dasar.
 - **Artikel memiliki beberapa ketidakkonsistenan**, terutama pada skenario sensitivitas, persentase penurunan keuntungan, dan data antartabel.
-
-![Pemakaian sumber daya](<Revisi/Pemakaian Sumber Daya.png>)
-
-![Sensitivitas permintaan](<Revisi/Sensitivitas Permintaan.png>)
-
-![Sensitivitas lead time](<Revisi/Sensitivitas Lead Time.png>)
 
 ## Evaluasi kritis terhadap artikel
 
